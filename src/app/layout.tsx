@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { CartProvider } from "@/components/CartProvider";
 import ScrollRevealObserver from "@/components/ScrollRevealObserver";
+import BackToTopButton from "@/components/BackToTopButton";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -39,6 +40,7 @@ export default function RootLayout({
           <Navbar />
           <main className="main-content">{children}</main>
           <Footer />
+          <BackToTopButton />
         </CartProvider>
       </body>
     </html>

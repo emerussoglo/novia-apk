@@ -4,7 +4,7 @@ import { useState } from "react";
 import type { Product } from "@/lib/products";
 import { useCart } from "@/components/CartProvider";
 import { useRouter } from "next/navigation";
-import ProductBox3D from "@/components/ProductBox3D";
+import ProductGallery from "@/components/ProductGallery";
 import { useDeliveryAvailability } from "@/hooks/useDeliveryAvailability";
 
 interface ProductQuickViewModalProps {
@@ -58,15 +58,9 @@ export default function ProductQuickViewModal({
         </button>
 
         <div className="exact-pdp-layout">
-          {/* Left Column: 3D Product Box */}
+          {/* Left Column: Product Gallery */}
           <div className="exact-pdp-visual">
-            <ProductBox3D
-              title={product.name.split("—")[0]}
-              subtitle={product.badge}
-              variant={product.visualVariant}
-              size="lg"
-              badge={product.badge}
-            />
+            <ProductGallery product={product} placement="detail" />
           </div>
 
           {/* Right Column: Exact Layout from Screenshot 8 */}
@@ -179,7 +173,6 @@ export default function ProductQuickViewModal({
               </div>
             </div>
 
-            
           </div>
         </div>
       </div>
