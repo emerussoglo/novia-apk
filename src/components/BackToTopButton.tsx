@@ -11,7 +11,7 @@ interface BackToTopButtonProps {
 
 export default function BackToTopButton({
   threshold = 300,
-  ariaLabel = "Retour en haut de la page",
+  ariaLabel = "",
 }: BackToTopButtonProps) {
   const [visible, setVisible] = useState(false);
   const [mounted, setMounted] = useState(false);
