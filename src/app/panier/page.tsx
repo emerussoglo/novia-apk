@@ -9,7 +9,7 @@ const formatPrice = (amount: number) =>
 const PENDING_PAYMENT_KEY = "prime-digital-pending-payment";
 
 export default function CartPage() {
-  const { items, total, updateQuantity, removeItem, clear, getItemProduct } =
+  const { items, total, removeItem, clear, getItemProduct } =
     useCart();
   const [customer, setCustomer] = useState({ name: "", email: "" });
   const [message, setMessage] = useState("");
@@ -187,7 +187,7 @@ export default function CartPage() {
         <div className="cart-layout-clean">
           <section className="cart-items-card">
             <div className="cart-card-header">
-              <h2>Votre sélection ({items.reduce((s, i) => s + i.quantity, 0)})</h2>
+              <h2>Votre sélection ({items.length})</h2>
             </div>
 
             <div className="cart-items-list">
@@ -203,34 +203,14 @@ export default function CartPage() {
                       </span>
                     </div>
 
-                    <div className="cart-item-stepper">
-                      <button
-                        type="button"
-                        onClick={() =>
-                          updateQuantity(item.productId, item.quantity - 1)
-                        }
-                      >
-                        −
-                      </button>
-                      <span className="stepper-count">{item.quantity}</span>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          updateQuantity(item.productId, item.quantity + 1)
-                        }
-                      >
-                        +
-                      </button>
-                    </div>
-
                     <div className="cart-item-price-col">
-                      <strong>{formatPrice(product.price * item.quantity)}</strong>
+                      <strong>{formatPrice(product.price)}</strong>
                     </div>
 
                     <button
                       className="cart-item-remove-btn"
                       onClick={() => removeItem(item.productId)}
-                      aria-label="Supprimer"
+                      aria-label="Supprimer {product.name}"
                     >
                       <i className="fa-solid fa-trash-can"></i>
                     </button>

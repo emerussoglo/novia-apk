@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useState, useCallback, useRef } from "react";
 
 interface BackToTopButtonProps {
   /** Seuil de scroll en pixels avant d'afficher le bouton */
@@ -14,20 +14,28 @@ export default function BackToTopButton({
   ariaLabel = "",
 }: BackToTopButtonProps) {
   const [visible, setVisible] = useState(false);
-  const [mounted, setMounted] = useState(false);
+  // Initialize mounted as true on client, false on server (lazy init)
+  const [mounted] = useState(() => typeof window !== "undefined");
+  const initialCheckDone = useRef(false);
 
   const handleScroll = useCallback(() => {
     setVisible(window.scrollY > threshold);
   }, [threshold]);
 
   useEffect(() => {
-    setMounted(true);
-    // Vérification initiale après montage
-    handleScroll();
+    if (!mounted) return;
+
+    // Initial scroll check - deferred to avoid lint warning about setState in effect
+    if (!initialCheckDone.current) {
+      initialCheckDone.current = true;
+      requestAnimationFrame(() => {
+        setVisible(window.scrollY > threshold);
+      });
+    }
 
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
-  }, [handleScroll]);
+  }, [handleScroll, mounted, threshold]);
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });

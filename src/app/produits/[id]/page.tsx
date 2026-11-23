@@ -17,7 +17,6 @@ export default function ProductDetailPage({
   const product = getProduct(id);
   const router = useRouter();
   const { addItem } = useCart();
-  const [quantity, setQuantity] = useState(1);
   const [added, setAdded] = useState(false);
   const [activeTab, setActiveTab] = useState<"details" | "specs" | "faq">("details");
   const { availableProducts, isLoading, error } = useDeliveryAvailability();
@@ -29,18 +28,14 @@ export default function ProductDetailPage({
 
   const handleAddToCart = () => {
     if (!isAvailable) return;
-    for (let i = 0; i < quantity; i++) {
-      addItem(product.id);
-    }
+    addItem(product.id);
     setAdded(true);
     window.setTimeout(() => setAdded(false), 2000);
   };
 
   const handleBuyNow = () => {
     if (!isAvailable) return;
-    for (let i = 0; i < quantity; i++) {
-      addItem(product.id);
-    }
+    addItem(product.id);
     router.push("/panier");
   };
 
@@ -117,41 +112,8 @@ export default function ProductDetailPage({
                   </div>
                 )}
 
-                {/* Sélecteur de quantité + Boutons d'action */}
+                {/* Boutons d'action (sans sélecteur de quantité - produits numériques) */}
                 <div className="product-actions">
-                  <div className="quantity-stepper">
-                    <label htmlFor="quantity" className="visually-hidden">Quantité</label>
-                    <button
-                      type="button"
-                      onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                      aria-label="Diminuer la quantité"
-                      disabled={quantity <= 1}
-                    >
-                      <i className="fa-solid fa-minus"></i>
-                    </button>
-                    <input
-                      type="number"
-                      id="quantity"
-                      value={quantity}
-                      onChange={(e) => {
-                        const val = parseInt(e.target.value) || 1;
-                        setQuantity(Math.min(10, Math.max(1, val)));
-                      }}
-                      min={1}
-                      max={10}
-                      className="quantity-input"
-                      aria-label="Quantité"
-                    />
-                    <button
-                      type="button"
-                      onClick={() => setQuantity((q) => Math.min(10, q + 1))}
-                      aria-label="Augmenter la quantité"
-                      disabled={quantity >= 10}
-                    >
-                      <i className="fa-solid fa-plus"></i>
-                    </button>
-                  </div>
-
                   <div className="action-buttons">
                     <button
                       type="button"

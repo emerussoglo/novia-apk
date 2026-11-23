@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import type { Product } from "@/lib/products";
 import { useCart } from "@/components/CartProvider";
 import { useRouter } from "next/navigation";
@@ -16,7 +15,6 @@ export default function ProductQuickViewModal({
   product,
   onClose,
 }: ProductQuickViewModalProps) {
-  const [quantity, setQuantity] = useState(1);
   const { addItem } = useCart();
   const router = useRouter();
   const { availableProducts, isLoading, error } = useDeliveryAvailability();
@@ -26,17 +24,13 @@ export default function ProductQuickViewModal({
 
   const handleAddToCart = () => {
     if (!isAvailable) return;
-    for (let i = 0; i < quantity; i++) {
-      addItem(product.id);
-    }
+    addItem(product.id);
     onClose();
   };
 
   const handleBuyNow = () => {
     if (!isAvailable) return;
-    for (let i = 0; i < quantity; i++) {
-      addItem(product.id);
-    }
+    addItem(product.id);
     router.push("/panier");
   };
 
@@ -95,24 +89,8 @@ export default function ProductQuickViewModal({
             </div>
             <p className="exact-pdp-description">{product.description}</p>
 
-            {/* Quantity Stepper + Ajouter + PayPal/Commander (Exact Screenshot 8) */}
+            {/* Actions: Ajouter + Commander (sans sélecteur de quantité - produits numériques) */}
             <div className="exact-pdp-actions">
-              <div className="exact-stepper">
-                <button
-                  type="button"
-                  onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                >
-                  −
-                </button>
-                <span>{quantity}</span>
-                <button
-                  type="button"
-                  onClick={() => setQuantity((q) => Math.min(10, q + 1))}
-                >
-                  +
-                </button>
-              </div>
-
               <button
                 type="button"
                 onClick={handleAddToCart}
