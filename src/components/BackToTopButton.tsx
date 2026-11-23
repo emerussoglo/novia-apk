@@ -42,7 +42,7 @@ export default function BackToTopButton({
       className="back-to-top"
       onClick={scrollToTop}
       aria-label={ariaLabel}
-      title="Retour en haut"
+      title=""
     >
       <i className="fa-solid fa-arrow-up" aria-hidden="true"></i>
       <span className="visually-hidden">{ariaLabel}</span>
