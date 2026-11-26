@@ -24,7 +24,7 @@ export const products: Product[] = [
   {
     id: "capcut-pro",
     name: "CapCut Pro — Téléphone",
-    price: 1000,
+    price: 2000,
     category: "Montage vidéo",
     badge: "TÉLÉPHONE",
     deviceType: "Téléphone",
