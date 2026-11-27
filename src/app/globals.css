@@ -83,6 +83,101 @@ img {
   width: 100%;
 }
 
+/* Legal information pages */
+.legal-page-clean {
+  min-height: 70vh;
+  padding: clamp(3rem, 8vw, 6rem) 1.25rem;
+  background:
+    radial-gradient(ellipse at 85% 5%, rgba(248, 96, 17, 0.1), transparent 34rem),
+    #f7f8f6;
+}
+
+.legal-container-clean {
+  width: min(100%, 860px);
+  margin: 0 auto;
+}
+
+.legal-header-clean {
+  margin-bottom: 2rem;
+}
+
+.legal-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid rgba(10, 42, 30, 0.12);
+  border-radius: var(--radius-pill);
+  background: #fff;
+  color: var(--color-primary);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+}
+
+.legal-title-clean {
+  margin-top: 1rem;
+  color: var(--color-primary);
+  font-size: clamp(2.25rem, 6vw, 3.75rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.legal-intro-clean {
+  max-width: 680px;
+  margin-top: 1rem;
+  color: #59645e;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.legal-card-box {
+  padding: clamp(1.4rem, 5vw, 2.75rem);
+  border: 1px solid rgba(10, 42, 30, 0.09);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 18px 55px rgba(17, 24, 39, 0.07);
+}
+
+.legal-section-block + .legal-section-block {
+  margin-top: 2rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid #edf0ed;
+}
+
+.legal-section-title {
+  margin-bottom: 0.75rem;
+  color: var(--color-primary);
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.legal-paragraph {
+  color: #4b5563;
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+.legal-paragraph + .legal-paragraph {
+  margin-top: 0.75rem;
+}
+
+.legal-footer-nav {
+  margin-top: 1.5rem;
+}
+
+.legal-back-clean {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.legal-back-clean:hover {
+  color: var(--color-accent);
+}
+
 /* ==========================================================================
    NAVBAR (Couleur UNIE Orange #F86011 - Exacte Image 1 & 6)
    ========================================================================== */

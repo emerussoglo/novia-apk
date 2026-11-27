@@ -88,8 +88,10 @@ export async function POST(request: Request) {
       (sum, item) => sum + item.unitPrice * item.quantity,
       0,
     );
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
-    if (!siteUrl) throw new Error("NEXT_PUBLIC_SITE_URL est manquante.");
+    // Keep checkout usable in preview deployments and local environments even
+    // when NEXT_PUBLIC_SITE_URL has not been configured.
+    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || new URL(request.url).origin)
+      .replace(/\/$/, "");
 
     const payload = await sasPayRequest("/checkout-sessions/", {
       method: "POST",
@@ -100,11 +102,19 @@ export async function POST(request: Request) {
         description: `Commande NovaStudio - ${safeItems.map((item) => item.name).join(", ")}`,
         customer_email: email,
         customer_name: name,
-        return_url: `${siteUrl.replace(/\/$/, "")}/panier`,
+        return_url: `${siteUrl}/panier`,
         metadata: { items: safeItems },
       }),
     });
     const session = payload?.data ?? payload;
+    if (
+      typeof session?.id !== "string" ||
+      typeof session?.checkout_url !== "string" ||
+      !/^https:\/\//i.test(session.checkout_url)
+    ) {
+      console.error("SasPay checkout returned an incomplete session", payload);
+      throw new Error("SasPay n’a pas retourné de lien de paiement valide.");
+    }
     return NextResponse.json({
       id: session.id,
       checkoutUrl: session.checkout_url,

@@ -5,13 +5,13 @@ export default function PrivacyPage() {
     <LegalPage
       label="INFORMATIONS"
       title="Politique de confidentialité"
-      intro="Cette page explique quelles informations Prime Digital utilise et comment elles sont protégées."
+      intro="Cette page explique quelles informations Nova Studio utilise et comment elles sont protégées."
       sections={[
         {
           title: "Données collectées",
           paragraphs: [
             "Lors d'une commande, nous recueillons uniquement les informations nécessaires au traitement du paiement et à la livraison numérique : nom, adresse email et informations liées à la transaction.",
-            "Les données de carte ou de mobile money sont saisies dans l'interface sécurisée de SasPay et ne sont pas stockées par Prime Digital.",
+            "Les données de carte ou de mobile money sont saisies dans l'interface sécurisée de SasPay et ne sont pas stockées par Nova Studio.",
           ],
         },
         {
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
           title: "Conservation et droits",
           paragraphs: [
             "Les données sont conservées pendant la durée nécessaire au suivi de la commande et aux obligations comptables applicables.",
-            "Pour demander une correction, une suppression ou une information sur tes données, contacte Prime Digital au 01 57 23 46 89.",
+            "Pour demander une correction, une suppression ou une information sur tes données, contacte Nova Studio au 01 57 23 46 89.",
           ],
         },
       ]}
