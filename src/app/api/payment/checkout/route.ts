@@ -2,15 +2,18 @@ import { NextResponse } from "next/server";
 import { getProduct } from "@/lib/products";
 import { sasPayRequest } from "@/lib/saspay";
 
-type RequestItem = { productId: string; quantity: number };
+// The cart stores one entry per digital product and currently sends only its
+// productId. Accept quantity for older cart clients, defaulting to one.
+type RequestItem = { productId: string; quantity?: number };
 
 function isRequestItem(item: unknown): item is RequestItem {
   if (!item || typeof item !== "object") return false;
   const candidate = item as Record<string, unknown>;
   return (
     typeof candidate.productId === "string" &&
-    typeof candidate.quantity === "number" &&
-    Number.isInteger(candidate.quantity)
+    (candidate.quantity === undefined ||
+      (typeof candidate.quantity === "number" &&
+        Number.isInteger(candidate.quantity)))
   );
 }
 
@@ -63,7 +66,8 @@ export async function POST(request: Request) {
     }> = [];
     for (const item of requestItems) {
       const product = getProduct(item.productId);
-      if (!product || item.quantity < 1 || item.quantity > 20) {
+      const quantity = item.quantity ?? 1;
+      if (!product || quantity < 1 || quantity > 20) {
         return NextResponse.json(
           { error: "Produit ou quantité invalide." },
           { status: 400 },
@@ -80,7 +84,7 @@ export async function POST(request: Request) {
       safeItems.push({
         productId: product.id,
         name: product.name,
-        quantity: item.quantity,
+        quantity,
         unitPrice: product.price,
       });
     }

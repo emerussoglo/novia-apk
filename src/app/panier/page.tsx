@@ -119,7 +119,7 @@ export default function CartPage() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          items,
+          items: items.map((item) => ({ ...item, quantity: 1 })),
           name: customer.name,
           email: customer.email,
         }),
