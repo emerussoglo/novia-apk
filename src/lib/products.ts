@@ -464,7 +464,6 @@ export const products: Product[] = [
     "Découvrez une nouvelle façon d'accéder à vos contenus de divertissement. Avec VYPN, utilisez une application intégrant une barre de recherche pour ouvrir directement le site geil.to. Depuis votre téléphone ou votre ordinateur compatible, vous pouvez accéder à l'interface du service et consulter les contenus qui y sont proposés, notamment des chaînes de télévision, des programmes sportifs, des séries et d'autres divertissements. Une solution pratique pour retrouver différents types de contenus depuis un même environnement, sans avoir à rechercher chaque programme séparément.",
 
   highlights: [
-    "Accès au site geil.to directement depuis la barre de recherche intégrée à VYPN.",
     "Consultation des chaînes de télévision proposées sur le service.",
     "Accès aux programmes sportifs disponibles.",
     "Découverte de séries et de contenus de divertissement.",
@@ -473,7 +472,7 @@ export const products: Product[] = [
   ],
 
   images: [
-    "/img/mockup/VYPN.png",
+    "/img/mockup/vypn.jpeg",
   ],
 
   mockupImage: "/img/mockup/vypn.jpeg",
@@ -491,7 +490,6 @@ export const products: Product[] = [
 
   whatYouGet: [
     "Le guide d'installation et d'utilisation de VYPN au format PDF.",
-    "Le lien d'accès au site geil.to.",
     "Les instructions pour accéder au service depuis votre appareil.",
     "Un accompagnement en cas de difficulté liée à la procédure d'accès.",
   ],
@@ -506,7 +504,6 @@ export const products: Product[] = [
 
   technicalSpecs: {
     "Application": "VYPN",
-    "Site d'accès": "geil.to",
     "Plateforme": "Téléphone et ordinateur",
     "Compatibilité": "Selon les versions disponibles de VYPN",
     "Système": "Android, Windows ou macOS selon la version compatible",
@@ -516,11 +513,6 @@ export const products: Product[] = [
   },
 
   faq: [
-    {
-      question: "Qu'est-ce que VYPN ?",
-      answer:
-        "VYPN est l'application utilisée dans cette procédure pour ouvrir le site geil.to grâce à sa barre de recherche intégrée.",
-    },
     {
       question: "Quels types de contenus puis-je retrouver ?",
       answer:
@@ -536,11 +528,7 @@ export const products: Product[] = [
       answer:
         "Oui, sous réserve de disposer d'une version compatible avec Windows ou macOS. Vérifiez la disponibilité de la version avant l'installation.",
     },
-    {
-      question: "Comment accéder au site après l'installation ?",
-      answer:
-        "Ouvrez VYPN, repérez sa barre de recherche intégrée, saisissez geil.to et validez pour ouvrir le site.",
-    },
+    
     {
       question: "Vais-je recevoir un guide d'utilisation ?",
       answer:
