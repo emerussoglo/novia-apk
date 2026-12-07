@@ -11,7 +11,7 @@ export type Product = {
   images?: string[];
   downloadFile: string;
   availableForPurchase: boolean;
-  visualVariant: "capcut" | "photoshop" | "premiere" | "sound-effects";
+  visualVariant: "capcut" | "photoshop" | "premiere" | "sound-effects" | "vypn";
   longDescription?: string;
   whyChoose?: string[];
   whatYouGet?: string[];
@@ -448,6 +448,106 @@ export const products: Product[] = [
       },
     ],
   },
+
+  {
+  id: "vypn",
+  name: "VYPN — Accès Divertissement",
+  price: 0, // À remplacer par ton prix
+  category: "Streaming et divertissement",
+  badge: "MULTI-ÉCRANS",
+  deviceType: "Téléphone & Ordinateur",
+
+  description:
+    "Profitez d'une expérience de divertissement accessible depuis votre téléphone ou votre ordinateur. Accédez au site dédié pour découvrir les chaînes TV, programmes sportifs, séries et contenus disponibles.",
+
+  longDescription:
+    "Découvrez une nouvelle façon d'accéder à vos contenus de divertissement. Avec VYPN, utilisez une application intégrant une barre de recherche pour ouvrir directement le site geil.to. Depuis votre téléphone ou votre ordinateur compatible, vous pouvez accéder à l'interface du service et consulter les contenus qui y sont proposés, notamment des chaînes de télévision, des programmes sportifs, des séries et d'autres divertissements. Une solution pratique pour retrouver différents types de contenus depuis un même environnement, sans avoir à rechercher chaque programme séparément.",
+
+  highlights: [
+    "Accès au site geil.to directement depuis la barre de recherche intégrée à VYPN.",
+    "Consultation des chaînes de télévision proposées sur le service.",
+    "Accès aux programmes sportifs disponibles.",
+    "Découverte de séries et de contenus de divertissement.",
+    "Utilisation possible sur téléphone et ordinateur compatibles.",
+    "Interface de navigation simple pour accéder au site.",
+  ],
+
+  images: [
+    "/img/mockup/VYPN.png",
+  ],
+
+  mockupImage: "/img/mockup/vypn.jpeg",
+  downloadFile: "/img/vypn-nova.pdf",
+  availableForPurchase: true,
+  visualVariant: "vypn",
+
+  whyChoose: [
+    "Retrouvez différents types de divertissements depuis un même accès.",
+    "Consultez les contenus disponibles sans multiplier les recherches.",
+    "Accédez au service depuis un téléphone ou un ordinateur compatible.",
+    "Profitez d'une procédure d'accès expliquée étape par étape.",
+    "Bénéficiez d'une solution pratique pour vos moments de détente.",
+  ],
+
+  whatYouGet: [
+    "Le guide d'installation et d'utilisation de VYPN au format PDF.",
+    "Le lien d'accès au site geil.to.",
+    "Les instructions pour accéder au service depuis votre appareil.",
+    "Un accompagnement en cas de difficulté liée à la procédure d'accès.",
+  ],
+
+  targetAudience: [
+    "Personnes souhaitant consulter des chaînes TV en ligne.",
+    "Amateurs de programmes sportifs.",
+    "Personnes intéressées par les séries et le divertissement.",
+    "Utilisateurs souhaitant accéder à leurs contenus depuis un téléphone.",
+    "Utilisateurs préférant regarder leurs programmes sur ordinateur.",
+  ],
+
+  technicalSpecs: {
+    "Application": "VYPN",
+    "Site d'accès": "geil.to",
+    "Plateforme": "Téléphone et ordinateur",
+    "Compatibilité": "Selon les versions disponibles de VYPN",
+    "Système": "Android, Windows ou macOS selon la version compatible",
+    "Navigation": "Barre de recherche intégrée à l'application",
+    "Contenus": "Selon le catalogue et les droits de diffusion du service",
+    "Livraison": "Guide PDF et instructions d'accès après confirmation",
+  },
+
+  faq: [
+    {
+      question: "Qu'est-ce que VYPN ?",
+      answer:
+        "VYPN est l'application utilisée dans cette procédure pour ouvrir le site geil.to grâce à sa barre de recherche intégrée.",
+    },
+    {
+      question: "Quels types de contenus puis-je retrouver ?",
+      answer:
+        "Le site peut proposer des chaînes de télévision, des programmes sportifs, des séries et d'autres contenus de divertissement. Le catalogue dépend du service et de sa disponibilité.",
+    },
+    {
+      question: "Puis-je utiliser VYPN sur mon téléphone ?",
+      answer:
+        "Oui, si une version compatible est disponible pour votre appareil. Le guide explique comment installer l'application et accéder au site.",
+    },
+    {
+      question: "Puis-je également l'utiliser sur ordinateur ?",
+      answer:
+        "Oui, sous réserve de disposer d'une version compatible avec Windows ou macOS. Vérifiez la disponibilité de la version avant l'installation.",
+    },
+    {
+      question: "Comment accéder au site après l'installation ?",
+      answer:
+        "Ouvrez VYPN, repérez sa barre de recherche intégrée, saisissez geil.to et validez pour ouvrir le site.",
+    },
+    {
+      question: "Vais-je recevoir un guide d'utilisation ?",
+      answer:
+        "Oui, un guide PDF explique les différentes étapes, de l'installation de l'application jusqu'à l'ouverture du site.",
+    },
+  ],
+},
 ];
 
 export function getOrderDelivery(productIds: string[]) {
