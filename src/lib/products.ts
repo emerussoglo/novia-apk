@@ -452,7 +452,7 @@ export const products: Product[] = [
   {
   id: "vypn",
   name: "VYPN — Accès Divertissement",
-  price: 0, // À remplacer par ton prix
+  price: 2000, 
   category: "Streaming et divertissement",
   badge: "MULTI-ÉCRANS",
   deviceType: "Téléphone & Ordinateur",
