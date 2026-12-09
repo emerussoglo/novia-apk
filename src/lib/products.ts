@@ -11,7 +11,7 @@ export type Product = {
   images?: string[];
   downloadFile: string;
   availableForPurchase: boolean;
-  visualVariant: "capcut" | "photoshop" | "premiere" | "sound-effects" | "vypn";
+  visualVariant: "capcut" | "photoshop" | "premiere" | "sound-effects" | "appli";
   longDescription?: string;
   whyChoose?: string[];
   whatYouGet?: string[];
@@ -476,9 +476,9 @@ export const products: Product[] = [
   ],
 
   mockupImage: "/img/mockup/vypn.jpeg",
-  downloadFile: "/img/vypn-nova.pdf",
+  downloadFile: "/img/guide-vypn-etapes.pdf",
   availableForPurchase: true,
-  visualVariant: "vypn",
+  visualVariant: "appli",
 
   whyChoose: [
     "Retrouvez différents types de divertissements depuis un même accès.",
@@ -489,7 +489,7 @@ export const products: Product[] = [
   ],
 
   whatYouGet: [
-    "Le guide d'installation et d'utilisation de VYPN au format PDF.",
+    "Le guide d'installation et d'utilisation de l'application au format PDF avec une vidéo explicative.",
     "Les instructions pour accéder au service depuis votre appareil.",
     "Un accompagnement en cas de difficulté liée à la procédure d'accès.",
   ],
@@ -503,9 +503,9 @@ export const products: Product[] = [
   ],
 
   technicalSpecs: {
-    "Application": "VYPN",
+    "Application": "Pour regarder les chaînes TV",
     "Plateforme": "Téléphone et ordinateur",
-    "Compatibilité": "Selon les versions disponibles de VYPN",
+    "Compatibilité": "Selon les versions disponibles",
     "Système": "Android, Windows ou macOS selon la version compatible",
     "Navigation": "Barre de recherche intégrée à l'application",
     "Contenus": "Selon le catalogue et les droits de diffusion du service",
@@ -519,7 +519,7 @@ export const products: Product[] = [
         "Le site peut proposer des chaînes de télévision, des programmes sportifs, des séries et d'autres contenus de divertissement. Le catalogue dépend du service et de sa disponibilité.",
     },
     {
-      question: "Puis-je utiliser VYPN sur mon téléphone ?",
+      question: "Puis-je utiliser l'application sur mon téléphone ?",
       answer:
         "Oui, si une version compatible est disponible pour votre appareil. Le guide explique comment installer l'application et accéder au site.",
     },
