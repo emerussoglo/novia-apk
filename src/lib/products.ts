@@ -450,8 +450,8 @@ export const products: Product[] = [
   },
 
   {
-  id: "vypn",
-  name: "VYPN — Accès Divertissement",
+  id: "appli-chaines-tv",
+  name: "Accès Divertissement",
   price: 2000, 
   category: "Streaming et divertissement",
   badge: "MULTI-ÉCRANS",
@@ -461,7 +461,7 @@ export const products: Product[] = [
     "Profitez d'une expérience de divertissement accessible depuis votre téléphone ou votre ordinateur. Accédez au site dédié pour découvrir les chaînes TV, programmes sportifs, séries et contenus disponibles.",
 
   longDescription:
-    "Découvrez une nouvelle façon d'accéder à vos contenus de divertissement. Avec VYPN, utilisez une application intégrant une barre de recherche pour ouvrir directement le site geil.to. Depuis votre téléphone ou votre ordinateur compatible, vous pouvez accéder à l'interface du service et consulter les contenus qui y sont proposés, notamment des chaînes de télévision, des programmes sportifs, des séries et d'autres divertissements. Une solution pratique pour retrouver différents types de contenus depuis un même environnement, sans avoir à rechercher chaque programme séparément.",
+    "Découvrez une nouvelle façon d'accéder à vos contenus de divertissement. Utilisez une application intégrant une barre de recherche pour ouvrir directement les chaines. Depuis votre téléphone ou votre ordinateur compatible, vous pouvez accéder à l'interface du service et consulter les contenus qui y sont proposés, notamment des chaînes de télévision, des programmes sportifs, des séries et d'autres divertissements. Une solution pratique pour retrouver différents types de contenus depuis un même environnement, sans avoir à rechercher chaque programme séparément.",
 
   highlights: [
     "Consultation des chaînes de télévision proposées sur le service.",
