@@ -440,7 +440,8 @@ img {
 .hero-banner-container {
   position: relative;
   width: 100%;
-  aspect-ratio: 1200 / 420;
+  height: clamp(300px, 29vw, 380px);
+  max-height: 380px;
   border-radius: 0;
   overflow: hidden;
   background-color: var(--color-primary);
@@ -4084,9 +4085,10 @@ img {
     padding: 0 0.8rem;
   }
   .hero-banner-container {
-    height: auto;
-    min-height: 0;
-    aspect-ratio: 4 / 5;
+    height: clamp(390px, 128vw, 520px);
+    min-height: 390px;
+    max-height: 520px;
+    aspect-ratio: auto;
     border-radius: 20px;
     box-shadow: 0 14px 34px rgba(10, 42, 30, 0.16);
   }
@@ -4116,6 +4118,74 @@ img {
     box-shadow: 0 8px 22px rgba(10, 42, 30, 0.07);
   }
   .exact-split-card { min-height: 190px; border-radius: 18px; }
+}
+
+/* Catalogue mobile : deux cartes lisibles par ligne */
+@media (max-width: 700px) {
+  .exact-nouveautes-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .exact-nouveautes-section,
+  .exact-catalog-container {
+    padding-left: 0.65rem;
+    padding-right: 0.65rem;
+  }
+
+  .exact-product-card {
+    min-width: 0;
+    padding: 0.65rem;
+    border-radius: 14px;
+  }
+
+  .exact-product-img-box {
+    margin-bottom: 0.65rem;
+    padding: 0.45rem;
+    border-radius: 12px;
+  }
+
+  .exact-product-title {
+    min-height: 2.8em;
+    margin-bottom: 0.45rem;
+    font-size: 0.78rem;
+  }
+
+  .exact-product-description {
+    display: -webkit-box;
+    min-height: 3.6em;
+    margin-bottom: 0.55rem;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    font-size: 0.68rem;
+  }
+
+  .exact-product-price-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-top: auto;
+  }
+
+  .exact-price-val {
+    font-size: 0.78rem;
+  }
+
+  .exact-product-device {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.62rem;
+  }
+
+  .exact-product-add-btn {
+    min-height: 42px;
+    margin-top: 0.65rem;
+    padding: 0.65rem 0.35rem;
+    font-size: 0.72rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

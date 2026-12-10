@@ -8,7 +8,7 @@ export default function FaqSection() {
   const faqs = [
     {
       question: "Comment se déroule la livraison ?",
-      answer: "Livraison instantanée par email dès validation de votre paiement.",
+      answer: "Après confirmation du paiement, vous recevez votre accès ou vos instructions de livraison par email.",
     },
     {
       question: "Quels moyens de paiement sont acceptés ?",

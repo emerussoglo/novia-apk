@@ -343,8 +343,8 @@ export default function ProductDetailPage({
           <section className="product-final-cta" aria-labelledby="final-cta-title">
             <h2 id="final-cta-title" className="visually-hidden">Prêt à commencer ?</h2>
             <div className="final-cta-content">
-              <h3>Prêt à passer au niveau supérieur ?</h3>
-              <p>Rejoignez des milliers de créateurs qui font confiance à NovaStudio pour leurs outils numériques.</p>
+              <h3>Prêt à créer des vidéos plus impactantes ?</h3>
+              <p>Choisissez votre offre, passez commande et soyez accompagné jusqu’à la réception de vos accès.</p>
               <div className="final-cta-buttons">
                 <button
                   type="button"

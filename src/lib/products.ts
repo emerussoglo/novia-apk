@@ -30,7 +30,7 @@ export const products: Product[] = [
     deviceType: "Téléphone",
 
     description:
-      "Passez au niveau supérieur sur mobile : créez des vidéos captivantes avec des effets premium, des animations, des sous-titres automatiques et des outils de montage avancés.",
+      "Transformez vos idées en vidéos qui donnent envie d’être regardées : montages dynamiques, sous-titres, animations, effets et exports en quelques minutes, depuis votre téléphone.",
 
     longDescription:
       "Donnez une nouvelle dimension à vos vidéos directement depuis votre téléphone. CapCut Pro vous permet de réaliser des montages plus créatifs, d'ajouter des effets visuels avancés, de travailler vos textes et animations, d'utiliser les outils de sous-titrage automatique et d'exploiter des fonctionnalités de retouche qui facilitent la création de vidéos professionnelles. Que vous créiez des TikTok, des Reels, des Shorts ou des vidéos publicitaires, profitez d'un environnement de montage plus complet pour donner vie à vos idées.",
@@ -53,17 +53,17 @@ export const products: Product[] = [
     visualVariant: "capcut",
 
     whyChoose: [
-      "Donnez un rendu plus professionnel à vos vidéos sans logiciel complexe.",
-      "Créez des sous-titres plus rapidement grâce aux outils automatiques.",
-      "Rendez vos vidéos plus dynamiques avec des animations, effets et transitions.",
-      "Accédez à des outils créatifs premium pour enrichir vos montages.",
-      "Montez, retouchez et exportez vos contenus directement depuis votre téléphone.",
+      "Créez des vidéos plus professionnelles sans passer des heures à tout apprendre.",
+      "Attirez l’attention dès les premières secondes grâce à des textes et animations impactants.",
+      "Ajoutez des sous-titres, effets et transitions au bon moment.",
+      "Gagnez du temps en montant directement depuis votre téléphone.",
+      "Adaptez vos contenus à TikTok, Instagram Reels et YouTube Shorts.",
     ],
 
     whatYouGet: [
-      "Une offre CapCut Pro pour téléphone selon les modalités de livraison.",
-      "Les instructions nécessaires pour profiter de votre offre.",
-      "Un accompagnement en cas de difficulté liée à la livraison.",
+      "L’offre CapCut Pro adaptée à votre téléphone.",
+      "Une procédure simple pour recevoir et utiliser votre accès.",
+      "Une assistance en cas de difficulté liée à la livraison.",
     ],
 
     targetAudience: [
@@ -115,7 +115,7 @@ export const products: Product[] = [
     deviceType: "Ordinateur",
 
     description:
-      "Transformez vos vidéos en contenus professionnels sur ordinateur grâce aux outils avancés de montage, d'animation, de retouche et de création.",
+      "Passez de montages ordinaires à des vidéos professionnelles : timeline précise, animations, couleurs, son et effets pour TikTok, Reels et YouTube.",
 
     longDescription:
       "Passez à un montage vidéo plus confortable et plus précis sur ordinateur. CapCut Pro Desktop vous permet de travailler vos séquences, de structurer vos montages sur une timeline, d'animer vos textes, d'ajouter des transitions, de retoucher vos images et de donner plus de rythme à vos productions. Avec ses outils créatifs, ses effets visuels, ses fonctionnalités audio et ses options avancées selon la version disponible, réalisez des vidéos adaptées aux réseaux sociaux, à la publicité, aux projets professionnels et à YouTube.",
@@ -138,17 +138,17 @@ export const products: Product[] = [
     visualVariant: "capcut",
 
     whyChoose: [
-      "Gagnez en précision grâce au montage sur ordinateur.",
-      "Travaillez vos séquences, vos textes et vos animations avec plus de confort.",
-      "Donnez une dimension plus professionnelle à vos vidéos.",
-      "Améliorez vos productions avec des effets, des transitions et des outils de retouche.",
-      "Réalisez des vidéos publicitaires, des contenus YouTube et des projets clients.",
+      "Travaillez chaque détail avec une timeline complète sur ordinateur.",
+      "Donnez du rythme à vos vidéos avec des transitions, textes et animations.",
+      "Obtenez un rendu plus propre grâce aux outils de son, couleur et retouche.",
+      "Créez plus vite des formats adaptés aux réseaux sociaux.",
+      "Réalisez des contenus pour votre marque, vos clients ou votre audience.",
     ],
 
     whatYouGet: [
-      "Une offre CapCut Pro pour ordinateur selon les modalités de livraison.",
-      "Les instructions nécessaires pour profiter de votre offre.",
-      "Un accompagnement en cas de difficulté liée à la livraison.",
+      "L’offre CapCut Pro adaptée à votre ordinateur.",
+      "Une procédure simple pour recevoir et utiliser votre accès.",
+      "Une assistance en cas de difficulté liée à la livraison.",
     ],
 
     targetAudience: [

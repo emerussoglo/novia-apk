@@ -10,7 +10,7 @@ export default function CtaSection() {
     <section className="exact-cta-section scroll-reveal">
       <div className="exact-cta-box">
         <h2 className="exact-cta-title">
-          Prêt à donner vie à votre prochain projet créatif ?
+          Vos prochaines vidéos peuvent déjà avoir un meilleur impact
         </h2>
         <div className="exact-cta-buttons">
           <button
