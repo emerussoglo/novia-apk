@@ -11,10 +11,12 @@ export default function Home() {
   return (
     <>
       <HeroSlider />
-      <TrustBar />
+      
       <ProductsSection />
       <SplitBanners />
-      <TestimonialsSection /> {/* Affichage de la section de captures WhatsApp */}
+      <TestimonialsSection />
+      <TrustBar />
+       {/* Affichage de la section de captures WhatsApp */}
       <TestimonialsCards /> 
       <CtaSection />
       <FaqSection />
