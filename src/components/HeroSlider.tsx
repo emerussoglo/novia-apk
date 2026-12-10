@@ -6,6 +6,7 @@ import Image from "next/image";
 interface BannerSlide {
   id: string;
   image: string;
+  mobileImage?: string;
   alt: string;
   link: string;
   title: string;
@@ -16,6 +17,7 @@ const bannerSlides: BannerSlide[] = [
   {
     id: "capcut-phone",
     image: "/img/banners/capcut.png",
+    mobileImage: "/img/banners/capcut-telephone.jpeg",
     alt: "CapCut Pro pour téléphone et ordinateur",
     link: "/produits/capcut-pro",
     title: "CapCut Pro",
@@ -24,6 +26,7 @@ const bannerSlides: BannerSlide[] = [
   {
     id: "capcut-computer",
     image: "/img/banners/capcut.png",
+    mobileImage: "/img/banners/capcut-telephone.jpeg",
     alt: "CapCut Pro pour ordinateur",
     link: "/produits/capcut-pc",
     title: "CapCut Pro",
@@ -32,6 +35,7 @@ const bannerSlides: BannerSlide[] = [
   {
     id: "photoshop",
     image: "/img/banners/photoshop1.png",
+    mobileImage: "/img/banners/photoshop-telephone.jpeg",
     alt: "Adobe Photoshop",
     link: "/produits/photoshop",
     title: "Adobe Photoshop",
@@ -40,6 +44,7 @@ const bannerSlides: BannerSlide[] = [
   {
     id: "premiere-pro",
     image: "/img/banners/premiere.png",
+    mobileImage: "/img/banners/adobe-telephone.jpeg",
     alt: "Adobe Premiere Pro",
     link: "/produits/premiere-pro",
     title: "Adobe Premiere Pro",
@@ -101,15 +106,20 @@ export default function HeroSlider() {
               aria-hidden={!isActive}
             >
               <Link href={slide.link} className="hero-banner-link">
-                <Image
-                  src={slide.image}
-                  alt={slide.alt}
-                  fill
-                  sizes="100vw"
-                  className="hero-banner-img"
-                  loading={idx === 0 ? "eager" : "lazy"}
-                  fetchPriority={idx === 0 ? "high" : "auto"}
-                />
+                <picture className="hero-banner-picture">
+                  {slide.mobileImage && (
+                    <source media="(max-width: 700px)" srcSet={slide.mobileImage} />
+                  )}
+                  <Image
+                    src={slide.image}
+                    alt={slide.alt}
+                    fill
+                    sizes="100vw"
+                    className="hero-banner-img"
+                    loading={idx === 0 ? "eager" : "lazy"}
+                    fetchPriority={idx === 0 ? "high" : "auto"}
+                  />
+                </picture>
                 <span className="hero-banner-caption">
                   <strong>{slide.title}</strong>
                   <span>{slide.price}</span>
